@@ -1,9 +1,9 @@
 class Vibra < Formula
   desc "Menu bar monitor for local AI coding agents"
   homepage "https://github.com/silex-ai-lab/silex_vibra"
-  url "https://github.com/silex-ai-lab/silex_vibra/archive/6795da2b83ec6a516a5e35f9c0352376cbea29fc.tar.gz"
-  version "0.5.0"
-  sha256 "a99ada4b1c840b7863e302a8b97ef2736f66ba1435d1507796d52c296150d29c"
+  url "https://github.com/silex-ai-lab/silex_vibra/archive/1c326ef699efe53586876825caf8ee35e8ecdd12.tar.gz"
+  version "0.7.0"
+  sha256 "1eed5ce7c1eb076cdb8760129443a3f7dc69c18cb2c496170ac74800b67f3623"
   license "Apache-2.0"
 
   depends_on macos: :sonoma
